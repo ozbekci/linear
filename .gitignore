@@ -1,0 +1,12 @@
+# Ignore LaTeX report files
+report/
+
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore OS metadata
+.DS_Store
+Thumbs.db
